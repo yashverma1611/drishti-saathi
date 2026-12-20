@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#020612">
   <meta name="format-detection" content="telephone=no">
-  <title>Drishti Saathi // Neural AI Interface</title>
+  <meta name="author" content="Yash Kumar Verma">
+  <title>Drishti Saathi | Edge AI Assistive Vision HUD — Yash Kumar Verma</title>
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -53,7 +54,7 @@
       padding: 0;
       min-height: 100vh;
       min-height: 100dvh;
-      width: 100vw;
+      width: 100%;
       overflow-x: hidden;
       overflow-y: auto;
       display: flex;
@@ -419,32 +420,32 @@
     </div>
   </header>
 
-  <!-- ================= 4-MODEL MULTI-AI ENSEMBLE STATUS BANNER (HACKATHON ARCHITECTURE) ================= -->
+  <!-- ================= 4-ENGINE CLIENT-SIDE MULTI-MODEL STATUS BANNER ================= -->
   <div class="relative z-30 bg-slate-950/90 backdrop-blur-md border-b border-cyan-500/30 px-2 sm:px-4 py-1.5 flex items-center justify-between gap-2 overflow-x-auto text-[9px] sm:text-[10px] font-mono-hud select-none shadow-md">
     <div class="flex items-center gap-1.5 min-w-max">
       <span class="w-2 h-2 rounded-full bg-purple-400 animate-pulse"></span>
-      <span class="text-slate-400">M1 [HF & YOLO]:</span>
-      <strong id="badge-model1" class="text-purple-300">HF TRANSFORMERS & YOLO (80 CLS)</strong>
+      <span class="text-slate-400">E1 [TF.JS VISION]:</span>
+      <strong id="badge-model1" class="text-purple-300">COCO-SSD EDGE (80 CLS)</strong>
     </div>
     <div class="flex items-center gap-1.5 min-w-max">
       <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-      <span class="text-slate-400">M2 [PYTORCH HAZARD]:</span>
-      <strong id="badge-model2" class="text-amber-300">STAIRS & POTHOLES AI</strong>
+      <span class="text-slate-400">E2 [SURFACE]:</span>
+      <strong id="badge-model2" class="text-amber-300">STAIRS &amp; DROP-OFF HEURISTIC</strong>
     </div>
     <div class="flex items-center gap-1.5 min-w-max">
       <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-      <span class="text-slate-400">M3 [STEERING]:</span>
-      <strong id="badge-model3" class="text-cyan-300">NATURAL COMPASS AI</strong>
+      <span class="text-slate-400">E3 [STEERING]:</span>
+      <strong id="badge-model3" class="text-cyan-300">KALMAN COMPASS AI</strong>
     </div>
     <div class="flex items-center gap-1.5 min-w-max">
       <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-      <span class="text-slate-400">M4 [PYTORCH DEPTH]:</span>
-      <strong id="badge-model4" class="text-emerald-300">METRIC RAYCASTER & TTC</strong>
+      <span class="text-slate-400">E4 [DEPTH]:</span>
+      <strong id="badge-model4" class="text-emerald-300">PINHOLE METRIC &amp; TTC</strong>
     </div>
     <div class="flex items-center gap-1.5 min-w-max">
       <span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span>
-      <span class="text-slate-400">MASTER ARBITER:</span>
-      <strong id="badge-fusion" class="text-cyan-200">SENSOR FUSION ONLINE</strong>
+      <span class="text-slate-400">ARBITER:</span>
+      <strong id="badge-fusion" class="text-cyan-200">CLIENT FUSION ONLINE</strong>
     </div>
   </div>
 
@@ -827,7 +828,7 @@
   <footer class="relative z-30 silver-panel px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs">
     
     <!-- Left Interaction Shortcuts -->
-    <div class="flex items-center gap-2">
+    <div class="flex flex-wrap items-center gap-2">
       <button onclick="announceSteeringGuidance()" class="px-3 py-1.5 rounded-lg bg-sky-950/80 hover:bg-sky-900 border border-cyan-500/60 text-cyan-200 font-bold font-mono-hud flex items-center gap-1.5 shadow-[0_0_10px_rgba(0,240,255,0.2)]">
         <span>🧭</span> <span>"कहाँ मुड़ें?" (Steer)</span>
       </button>
@@ -848,11 +849,11 @@
       <span id="btn-talk-text">ACTIVATE VOICE MATRIX</span>
     </button>
 
-    <!-- Right Live UTC Clock -->
-    <div class="flex items-center gap-4 text-slate-400 font-mono-hud text-[11px]">
+    <!-- Right Live UTC Clock & Author Credit -->
+    <div class="flex flex-wrap items-center gap-3 text-slate-400 font-mono-hud text-[11px]">
       <div class="flex items-center gap-1.5">
         <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
-        <span>JARVIS AUDIO BUS: READY</span>
+        <span>BY YASH KUMAR VERMA</span>
       </div>
       <div id="live-clock" class="text-white font-bold">12:00:00 UTC</div>
     </div>
